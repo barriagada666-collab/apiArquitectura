@@ -1,5 +1,9 @@
 # apiArquitectura
 
+<p align="center">
+  <img src="assets/logo.svg" alt="Logo de la aplicación" width="110" />
+</p>
+
 [![En construcción](https://img.shields.io/badge/En%20construcci%C3%B3n-En%20construcci%C3%B3n-f59e0b?style=for-the-badge&logoColor=white&labelColor=78350f)](https://github.com/barriagada666-collab)
 
 Repositorio creado como espacio de trabajo para la API de arquitectura. Descripción del proyecto: **"primera"**.
